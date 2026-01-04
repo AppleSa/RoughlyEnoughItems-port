@@ -388,6 +388,13 @@ public interface ConfigObject {
     SearchMode getModSearchMode();
     
     /**
+     * Returns whether the partial recipes warning popup is hidden.
+     *
+     * @return whether the partial recipes warning popup is hidden
+     */
+    boolean isPartialRecipesWarningHidden();
+    
+    /**
      * Returns whether the JEI compatibility layer is enabled.
      *
      * @return whether the JEI compatibility layer is enabled

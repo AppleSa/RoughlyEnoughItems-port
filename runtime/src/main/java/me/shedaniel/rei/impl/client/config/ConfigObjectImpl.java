@@ -578,6 +578,15 @@ public class ConfigObjectImpl implements ConfigObject, ConfigData {
         return advanced.search.modSearch;
     }
     
+    @Override
+    public boolean isPartialRecipesWarningHidden() {
+        return advanced.notifications.hidePartialRecipesWarning;
+    }
+    
+    public void setPartialRecipesWarningHidden(boolean hidden) {
+        advanced.notifications.hidePartialRecipesWarning = hidden;
+    }
+    
     public static class Basics {
         public List<FavoriteEntry> favorites = new ArrayList<>();
         public List<FavoriteEntry> hiddenFavorites = new ArrayList<>();
@@ -662,6 +671,7 @@ public class ConfigObjectImpl implements ConfigObject, ConfigData {
         public Commands commands = new Commands();
         public Miscellaneous miscellaneous = new Miscellaneous();
         public Filtering filtering = new Filtering();
+        public Notifications notifications = new Notifications();
         
         public static class Tooltips {
             @Comment("Declares whether REI should append mod names to entries.")
@@ -669,6 +679,11 @@ public class ConfigObjectImpl implements ConfigObject, ConfigData {
             @Comment("Declares whether favorites tooltip should be displayed.")
             public boolean displayFavoritesTooltip = false;
             public boolean displayIMEHints = true;
+        }
+        
+        public static class Notifications {
+            @Comment("Declares whether the partial recipes warning should be hidden.")
+            public boolean hidePartialRecipesWarning = false;
         }
         
         public static class Layout {

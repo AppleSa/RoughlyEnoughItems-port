@@ -75,6 +75,8 @@ public interface AllREIConfigGroups {
     OptionGroup ACCESSIBILITY_FEATURES = make("accessibility.features")
             .add(VANILLA_RECIPE_BOOK)
             .add(STATUS_EFFECTS_LOCATION);
+    OptionGroup ACCESSIBILITY_NOTIFICATIONS = make("accessibility.notifications")
+            .add(HIDE_PARTIAL_RECIPES_WARNING);
     OptionGroup FILTERING_FILTERING = make("filtering.filtering")
             .add(CATEGORIES)
             .add(CUSTOMIZED_FILTERING);
