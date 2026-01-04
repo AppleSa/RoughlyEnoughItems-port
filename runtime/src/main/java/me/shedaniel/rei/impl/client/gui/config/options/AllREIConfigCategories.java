@@ -52,7 +52,8 @@ public interface AllREIConfigCategories {
             .add(ACCESSIBILITY_DISPLAY)
             .add(ACCESSIBILITY_WIDGETS)
             .add(ACCESSIBILITY_INVENTORY_SEARCH)
-            .add(ACCESSIBILITY_FEATURES);
+            .add(ACCESSIBILITY_FEATURES)
+            .add(ACCESSIBILITY_NOTIFICATIONS);
     OptionCategory FILTERING = make("filtering")
             .add(FILTERING_FILTERING)
             .add(FILTERING_ADVANCED);

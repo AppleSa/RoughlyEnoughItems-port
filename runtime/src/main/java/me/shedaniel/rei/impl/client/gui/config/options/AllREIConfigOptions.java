@@ -261,6 +261,8 @@ public interface AllREIConfigOptions {
             .enabledDisabled();
     CompositeOption<Boolean> ENTRY_LIST_PERFORMANCE = make("debug.entry_list_performance", i -> i.advanced.layout.debugRenderTimeRequired, (i, v) -> i.advanced.layout.debugRenderTimeRequired = v)
             .enabledDisabled();
+    CompositeOption<Boolean> HIDE_PARTIAL_RECIPES_WARNING = make("notifications.hide_partial_recipes_warning", i -> i.advanced.notifications.hidePartialRecipesWarning, (i, v) -> i.advanced.notifications.hidePartialRecipesWarning = v)
+            .enabledDisabled();
     CompositeOption<Object> DISPLAY_REGISTRY_ANALYSIS = make("debug.display_registry_analysis", i -> null, (i, v) -> new Object())
             .details((access, option, onClose) -> Minecraft.getInstance().setScreen(new DisplayRegistryInfoScreen(onClose)))
             .requiresLevel();
